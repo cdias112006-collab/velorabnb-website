@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airbnb Clone - Login & Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="auth-container">
+
+    <!-- Logo Section -->
+    <div class="logo-box">
+
+      <h1>Velorabnb</h1>
+    </div>
+
+    <div id="formContainer">
+
+      <!-- Registration Form -->
+      <form id="registerForm">
+        <h2>Create Account</h2>
+
+        <label>Full Name</label>
+        <input type="text" id="name" required>
+
+        <label>Username</label>
+        <input type="text" id="username" required>
+
+        <label>Password</label>
+        <div class="password-box">
+          <input type="password" id="password" required>
+          <span class="togglePassword" data-target="password">👁️</span>
+        </div>
+
+        <label>Gender</label>
+        <select id="gender" required>
+          <option value="">Select</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone" required pattern="[0-9]{10}" placeholder="10-digit number">
+
+        <!-- Terms -->
+        <div class="terms-box">
+          <input type="checkbox" id="terms" required>
+          <label for="terms">
+            I agree to the
+            <a href="#" id="openTerms">Terms & Conditions</a>
+          </label>
+        </div>
+
+        <button type="submit">Register</button>
+        <p>Already have an account? <a href="#" id="showLogin">Login here</a></p>
+      </form>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="hidden">
+        <h2>Welcome Back</h2>
+
+        <label>Username</label>
+        <input type="text" id="loginUsername" required>
+
+        <label>Password</label>
+        <div class="password-box">
+          <input type="password" id="loginPassword" required>
+          <span class="togglePassword" data-target="loginPassword">👁️</span>
+        </div>
+
+        <button type="submit">Login</button>
+        <p>Don't have an account? <a href="#" id="showRegister">Register here</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- TERMS & CONDITIONS POPUP -->
+  <div id="termsModal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Airbnb Terms & Conditions</h2>
+      <p>
+        By creating an account, you agree to the following:
+      </p>
+
+      <ul>
+        <li>You must provide accurate and real information.</li>
+        <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
+        <li>Your activities on this platform must comply with all local laws.</li>
+        <li>You will not post harmful, illegal, or prohibited content.</li>
+        <li>Bookings or listings must follow safety, community, and trust guidelines.</li>
+        <li>Airbnb has the right to suspend accounts violating community rules.</li>
+        <li>Users must behave respectfully and avoid harassment, fraud, or abuse.</li>
+        <li>Payment and refund policies must be followed as described by Airbnb.</li>
+      </ul>
+
+      <button id="closeTerms" class="close-btn">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

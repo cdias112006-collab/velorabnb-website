@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotels</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="hotels.css"/>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+</head>
+
+<body class="hotels-body">
+
+<!-- ================= HEADER ================= -->
+<header class="hotels-header">
+  <h2 id="pageTitle">Hotels</h2>
+  <button class="back-btn" onclick="window.history.back()">Back</button>
+</header>
+
+<!-- ================= FILTERS ================= -->
+<section class="filters">
+  <div>
+    <label>Price:</label>
+    <select id="priceFilter">
+      <option value="all">All</option>
+      <option value="0-100">$0 - $100</option>
+      <option value="101-200">$101 - $200</option>
+      <option value="201-300">$201 - $300</option>
+      <option value="301-10000">$301+</option>
+    </select>
+  </div>
+
+  <div>
+    <label>Rating:</label>
+    <select id="ratingFilter">
+      <option value="all">All</option>
+      <option value="4">4 & above</option>
+      <option value="3">3 & above</option>
+      <option value="2">2 & above</option>
+    </select>
+  </div>
+
+  <div>
+    <label>Amenities:</label>
+    <div id="amenitiesFilters">
+      <label><input type="checkbox" value="Pool"> Pool</label>
+      <label><input type="checkbox" value="WiFi"> WiFi</label>
+      <label><input type="checkbox" value="Breakfast"> Breakfast</label>
+      <label><input type="checkbox" value="Gym"> Gym</label>
+      <label><input type="checkbox" value="Spa"> Spa</label>
+      <label><input type="checkbox" value="Restaurant"> Restaurant</label>
+      <label><input type="checkbox" value="Sea View"> Sea View</label>
+    </div>
+  </div>
+
+  <div>
+    <label>Sort:</label>
+    <select id="sortFilter">
+      <option value="none">Default</option>
+      <option value="priceAsc">Price ↑</option>
+      <option value="priceDesc">Price ↓</option>
+      <option value="ratingAsc">Rating ↑</option>
+      <option value="ratingDesc">Rating ↓</option>
+    </select>
+  </div>
+</section>
+
+<!-- ================= HOTELS GRID ================= -->
+<section class="hotels-section">
+  <div class="hotels-grid" id="hotelsGrid">
+    <!-- Rendered via JS -->
+  </div>
+</section>
+
+<!-- ================= BOOKING MODAL ================= -->
+<div id="bookingModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+
+    <h2 id="modalHotelName">Hotel Name</h2>
+
+    <div class="modal-body">
+      <div class="form-group">
+        <label>Check-in</label>
+        <input type="date" id="checkIn">
+      </div>
+
+      <div class="form-group">
+        <label>Check-out</label>
+        <input type="date" id="checkOut">
+      </div>
+
+      <div class="form-group">
+        <label>Guests</label>
+        <input type="number" id="guests" min="1" value="1">
+      </div>
+
+      <p id="finalPrice" class="price-output">Total Price: ₹0</p>
+
+      <hr>
+
+      <h3 class="section-title">Payment Method</h3>
+
+      <div class="payment-methods">
+        <label>
+          <input type="radio" name="paymentMethod" value="card" checked>
+          Card
+        </label>
+        <label>
+          <input type="radio" name="paymentMethod" value="upi">
+          UPI
+        </label>
+      </div>
+
+      <!-- CARD -->
+      <div id="cardDetails">
+        <div class="form-group">
+          <label>Name on Card</label>
+          <input type="text" id="cardName">
+        </div>
+
+        <div class="form-group">
+          <label>Card Number</label>
+          <input type="text" id="cardNumber">
+        </div>
+
+        <div class="form-inline">
+          <div class="form-group">
+            <label>MM</label>
+            <input type="text" id="expiryMonth">
+          </div>
+          <div class="form-group">
+            <label>YYYY</label>
+            <input type="text" id="expiryYear">
+          </div>
+          <div class="form-group">
+            <label>CVV</label>
+            <input type="text" id="cvv">
+          </div>
+        </div>
+      </div>
+
+      <!-- UPI -->
+      <div id="upiDetails" style="display:none;">
+        <div class="form-group">
+          <label>UPI ID</label>
+          <input type="text" id="upiId">
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <button id="cancelBtn" class="cancel-btn">Cancel</button>
+      <button id="payBtn" class="confirm-btn">Pay & Book</button>
+      <button id="saveBookingBtn" class="save-btn">Save</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= FEEDBACK MODAL ================= -->
+<div id="feedbackModal" class="modal">
+  <div class="modal-content">
+    <span id="closeFeedback" class="close">&times;</span>
+
+    <h2 id="feedbackHotelTitle">Hotel Feedback</h2>
+
+    <div class="form-group">
+      <label>Your Name (optional)</label>
+      <input type="text" id="fbName">
+    </div>
+
+    <div class="form-group">
+      <label>Rating</label>
+      <div class="star-rating" id="starRating">
+        <i class="fa fa-star" data-value="1"></i>
+        <i class="fa fa-star" data-value="2"></i>
+        <i class="fa fa-star" data-value="3"></i>
+        <i class="fa fa-star" data-value="4"></i>
+        <i class="fa fa-star" data-value="5"></i>
+      </div>
+      <input type="hidden" id="fbRating" value="0">
+    </div>
+
+    <div class="form-group">
+      <label>Comment</label>
+      <textarea id="fbComment" rows="4"></textarea>
+    </div>
+
+    <button id="submitFeedback" class="confirm-btn">
+      Submit Feedback
+    </button>
+
+    <div id="feedbackSuccess" class="feedback-success hidden">
+      <i class="fa fa-check-circle"></i>
+      <p>Thanks for your feedback!</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script src="hotels.js"></script>
+
+</body>
+</html>

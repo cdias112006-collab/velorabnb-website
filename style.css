@@ -1,0 +1,169 @@
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: url("background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: gold;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  z-index: -1;
+}
+
+/* CONTAINER */
+.auth-container {
+  background: rgba(0, 0, 0, 0.9);
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px gold;
+  width: 370px;
+  text-align: center;
+  color: gold;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* LOGO */
+.logo-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 90px;
+  filter: drop-shadow(0 0 10px gold);
+}
+
+.logo-box h1 {
+  font-size: 1.8em;
+  text-shadow: 0 0 10px gold;
+  font-weight: bold;
+}
+
+/* FORMS */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+label {
+  text-align: left;
+  font-weight: 500;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid gold;
+  border-radius: 8px;
+  background-color: black;
+  color: gold;
+  outline: none;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: gold;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #d4af37;
+  transform: scale(1.05);
+}
+
+/* PASSWORD TOGGLE */
+.password-box {
+  position: relative;
+  width: 100%;
+}
+
+.password-box input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.togglePassword {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  color: gold;
+}
+
+/* TERMS */
+.terms-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* MODAL POPUP */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background: black;
+  padding: 25px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 450px;
+  color: gold;
+  border: 2px solid gold;
+  text-align: left;
+  box-shadow: 0 0 15px gold;
+}
+
+.modal-content ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.close-btn {
+  margin-top: 15px;
+  width: 100%;
+}
+
+/* HIDDEN */
+.hidden {
+  display: none !important;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

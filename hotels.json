@@ -1,0 +1,374 @@
+[
+  {
+    "id": 1,
+    "name": "Goa Grand Resort",
+    "destination": "goa",
+    "price": 4999,
+    "rating": 4.5,
+    "amenities": ["wifi", "pool", "parking"],
+    "image": "https://images.unsplash.com/photo-1501117716987-c8e1ecb2101f"
+  },
+  {
+    "id": 2,
+    "name": "Seabreeze Beach Hotel",
+    "destination": "goa",
+    "price": 3899,
+    "rating": 4.2,
+    "amenities": ["wifi", "ac", "restaurant"],
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+  },
+  {
+    "id": 3,
+    "name": "Goa Luxury Palace",
+    "destination": "goa",
+    "price": 7999,
+    "rating": 4.7,
+    "amenities": ["wifi", "pool", "spa", "gym"],
+    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688"
+  },
+  {
+    "id": 4,
+    "name": "Coconut Bay Resort",
+    "destination": "goa",
+    "price": 2999,
+    "rating": 4.0,
+    "amenities": ["parking", "restaurant"],
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85"
+  },
+  {
+    "id": 5,
+    "name": "Golden Pearl Suites",
+    "destination": "goa",
+    "price": 6500,
+    "rating": 4.6,
+    "amenities": ["wifi", "ac", "pool"],
+    "image": "https://images.unsplash.com/photo-1504628297120-220d3f1f1c8a"
+  },
+  {
+    "id": 6,
+    "name": "Goa Heritage Inn",
+    "destination": "goa",
+    "price": 3200,
+    "rating": 4.1,
+    "amenities": ["wifi", "restaurant"],
+    "image": "https://images.unsplash.com/photo-1551776235-dde6d4829808"
+  },
+  {
+    "id": 7,
+    "name": "Blue Lagoon Hotel",
+    "destination": "goa",
+    "price": 5700,
+    "rating": 4.3,
+    "amenities": ["wifi", "pool", "bar"],
+    "image": "https://images.unsplash.com/photo-1507250301718-1ad5000e32c2"
+  },
+  {
+    "id": 8,
+    "name": "Oceanic Palm Resort",
+    "destination": "goa",
+    "price": 4200,
+    "rating": 4.4,
+    "amenities": ["wifi", "parking", "spa"],
+    "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+  },
+  {
+    "id": 9,
+    "name": "Sunset View Retreat",
+    "destination": "goa",
+    "price": 5600,
+    "rating": 4.5,
+    "amenities": ["wifi", "ac"],
+    "image": "https://images.unsplash.com/photo-1501116319090-2ce8a1648aa9"
+  },
+  {
+    "id": 10,
+    "name": "Lagoon Paradise Hotel",
+    "destination": "goa",
+    "price": 7500,
+    "rating": 4.8,
+    "amenities": ["wifi", "pool", "spa", "gym"],
+    "image": "https://images.unsplash.com/photo-1502673530728-f79b4cab31b1"
+  },
+
+  {
+    "id": 11,
+    "name": "Eiffel View Hotel",
+    "destination": "paris",
+    "price": 15999,
+    "rating": 4.7,
+    "amenities": ["wifi", "ac", "restaurant"],
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+  },
+  {
+    "id": 12,
+    "name": "Paris Luxury Suites",
+    "destination": "paris",
+    "price": 18999,
+    "rating": 4.8,
+    "amenities": ["wifi", "spa", "gym"],
+    "image": "https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba"
+  },
+  {
+    "id": 13,
+    "name": "Louvre Palace Inn",
+    "destination": "paris",
+    "price": 12999,
+    "rating": 4.6,
+    "amenities": ["wifi", "restaurant", "ac"],
+    "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d"
+  },
+  {
+    "id": 14,
+    "name": "Champs Elysees Resort",
+    "destination": "paris",
+    "price": 17500,
+    "rating": 4.7,
+    "amenities": ["wifi", "parking", "bar"],
+    "image": "https://images.unsplash.com/photo-1500048993953-d23a436266cf"
+  },
+  {
+    "id": 15,
+    "name": "City Light Hotel",
+    "destination": "paris",
+    "price": 11200,
+    "rating": 4.3,
+    "amenities": ["wifi", "ac"],
+    "image": "https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba"
+  },
+  {
+    "id": 16,
+    "name": "Paris Central Resort",
+    "destination": "paris",
+    "price": 14999,
+    "rating": 4.5,
+    "amenities": ["wifi", "restaurant"],
+    "image": "https://images.unsplash.com/photo-1528901166007-3784c7dd3653"
+  },
+  {
+    "id": 17,
+    "name": "Montmartre Elite Suites",
+    "destination": "paris",
+    "price": 16800,
+    "rating": 4.6,
+    "amenities": ["wifi", "ac", "gym"],
+    "image": "https://images.unsplash.com/photo-1500048993953-d23a436266cf"
+  },
+  {
+    "id": 18,
+    "name": "Arc Palace Hotel",
+    "destination": "paris",
+    "price": 13999,
+    "rating": 4.4,
+    "amenities": ["wifi", "spa"],
+    "image": "https://images.unsplash.com/photo-1502672023488-70e25813eb80"
+  },
+  {
+    "id": 19,
+    "name": "River Seine Retreat",
+    "destination": "paris",
+    "price": 12500,
+    "rating": 4.3,
+    "amenities": ["wifi", "restaurant"],
+    "image": "https://images.unsplash.com/photo-1528901166007-3784c7dd3653"
+  },
+  {
+    "id": 20,
+    "name": "Paris Dream Resort",
+    "destination": "paris",
+    "price": 19999,
+    "rating": 4.9,
+    "amenities": ["wifi", "spa", "pool", "gym"],
+    "image": "https://images.unsplash.com/photo-1528901166007-3784c7dd3653"
+  },
+
+
+  {
+    "id": 21,
+    "name": "Dubai Royal Palace",
+    "destination": "dubai",
+    "price": 21999,
+    "rating": 4.9,
+    "amenities": ["wifi", "pool", "spa", "gym"],
+    "image": "https://images.unsplash.com/photo-1501117716987-c8e1ecb2101f"
+  },
+  {
+  "id": 21,
+  "name": "Dubai Royal Palace",
+  "destination": "dubai",
+  "price": 21999,
+  "rating": 4.9,
+  "amenities": ["wifi", "pool", "spa", "gym"],
+  "image": "https://images.unsplash.com/photo-1501117716987-c8e1ecb2101f"
+},
+{
+  "id": 22,
+  "name": "Palm Jumeirah Resort",
+  "destination": "dubai",
+  "price": 18999,
+  "rating": 4.8,
+  "amenities": ["wifi", "restaurant", "pool"],
+  "image": "https://images.unsplash.com/photo-1505691723518-36a5ac3be353"
+},
+{
+  "id": 23,
+  "name": "Burj Crown Suites",
+  "destination": "dubai",
+  "price": 24500,
+  "rating": 4.9,
+  "amenities": ["wifi", "ac", "spa", "gym"],
+  "image": "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a"
+},
+{
+  "id": 24,
+  "name": "Desert Mirage Hotel",
+  "destination": "dubai",
+  "price": 17500,
+  "rating": 4.6,
+  "amenities": ["wifi", "parking", "restaurant"],
+  "image": "https://images.unsplash.com/photo-1519824145371-296894a0daa9"
+},
+{
+  "id": 25,
+  "name": "Skyline Elite Towers",
+  "destination": "dubai",
+  "price": 21000,
+  "rating": 4.7,
+  "amenities": ["wifi", "gym", "spa"],
+  "image": "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a"
+},
+{
+  "id": 26,
+  "name": "Dubai Grand Marina",
+  "destination": "dubai",
+  "price": 16800,
+  "rating": 4.5,
+  "amenities": ["wifi", "pool", "restaurant"],
+  "image": "https://images.unsplash.com/photo-1504628297120-220d3f1f1c8a"
+},
+{
+  "id": 27,
+  "name": "Golden Sand Resort",
+  "destination": "dubai",
+  "price": 15900,
+  "rating": 4.4,
+  "amenities": ["wifi", "ac", "parking"],
+  "image": "https://images.unsplash.com/photo-1551776235-dde6d4829808"
+},
+{
+  "id": 28,
+  "name": "Miracle Palace Hotel",
+  "destination": "dubai",
+  "price": 19900,
+  "rating": 4.8,
+  "amenities": ["wifi", "spa", "pool"],
+  "image": "https://images.unsplash.com/photo-1507250301718-1ad5000e32c2"
+},
+{
+  "id": 29,
+  "name": "Luxury Horizon Inn",
+  "destination": "dubai",
+  "price": 22300,
+  "rating": 4.9,
+  "amenities": ["wifi", "gym", "restaurant"],
+  "image": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+},
+{
+  "id": 30,
+  "name": "Dubai Pearl Executive",
+  "destination": "dubai",
+  "price": 18500,
+  "rating": 4.6,
+  "amenities": ["wifi", "ac", "spa"],
+  "image": "https://images.unsplash.com/photo-1502673530728-f79b4cab31b1"
+},
+{
+  "id": 41,
+  "name": "Ubud Jungle Resort",
+  "destination": "bali",
+  "price": 2500000,
+  "rating": 4.9,
+  "amenities": ["pool", "spa", "breakfast"],
+  "image": "https://images.unsplash.com/photo-1549187774-b4ef1f104e33"
+},
+{
+  "id": 42,
+  "name": "Kuta Beachfront Hotel",
+  "destination": "bali",
+  "price": 1800000,
+  "rating": 4.5,
+  "amenities": ["wifi", "pool"],
+  "image": "https://images.unsplash.com/photo-1501117716987-c8e1ecb2101f"
+},
+{
+  "id": 43,
+  "name": "Seminyak Luxury Villas",
+  "destination": "bali",
+  "price": 3200000,
+  "rating": 4.8,
+  "amenities": ["pool", "gym"],
+  "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+},
+{
+  "id": 44,
+  "name": "Nusa Dua Paradise Resort",
+  "destination": "bali",
+  "price": 3000000,
+  "rating": 4.7,
+  "amenities": ["spa", "breakfast"],
+  "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267"
+},
+{
+  "id": 45,
+  "name": "Uluwatu Cliff Hotel",
+  "destination": "bali",
+  "price": 2900000,
+  "rating": 4.6,
+  "amenities": ["sea view", "pool"],
+  "image": "https://images.unsplash.com/photo-1502673530728-f79b4cab31b1"
+},
+{
+  "id": 46,
+  "name": "Sanur Garden Resort",
+  "destination": "bali",
+  "price": 1900000,
+  "rating": 4.4,
+  "amenities": ["wifi", "gym"],
+  "image": "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a"
+},
+{
+  "id": 47,
+  "name": "Canggu Surf Stay",
+  "destination": "bali",
+  "price": 2100000,
+  "rating": 4.5,
+  "amenities": ["wifi", "breakfast"],
+  "image": "https://images.unsplash.com/photo-1542317854-5967d53f4f39"
+},
+{
+  "id": 48,
+  "name": "Bali Lagoon Suites",
+  "destination": "bali",
+  "price": 2600000,
+  "rating": 4.6,
+  "amenities": ["pool"],
+  "image": "https://images.unsplash.com/photo-1533777324565-a040eb52fac1"
+},
+{
+  "id": 49,
+  "name": "Tropical Bliss Resort",
+  "destination": "bali",
+  "price": 2700000,
+  "rating": 4.7,
+  "amenities": ["pool", "restaurant"],
+  "image": "https://images.unsplash.com/photo-1542317853-e0e73fc82af5"
+},
+{
+  "id": 50,
+  "name": "Crystal Bay Resort",
+  "destination": "bali",
+  "price": 2200000,
+  "rating": 4.3,
+  "amenities": ["wifi", "breakfast"],
+  "image": "https://images.unsplash.com/photo-1501117716987-c8e1ecb2101f"
+}
+]

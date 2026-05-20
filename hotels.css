@@ -1,0 +1,528 @@
+:root {
+  --gold: #d4af37;
+  --bg: #0b0b0b;
+  --text: #eee;
+  --muted: #999;
+}
+:root {
+  --bg: #0b0b0b;
+  --text: #eee;
+  --muted: #999;
+  --primary: #d4af37;
+}
+
+body.theme-rose {
+  --bg: #1a0b0b;
+  --text: #ffd6d6;
+  --muted: #ffbaba;
+  --primary: #ff4d6d;
+}
+
+body.theme-gold {
+  --bg: #0b0b0b;
+  --text: #eee;
+  --muted: #999;
+  --primary: #d4af37;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+body.hotels-body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+.hotels-header {
+  position: relative;
+  text-align: center;
+  padding: 30px 80px;
+  border-bottom: 1px solid rgba(212,175,55,0.2);
+}
+
+.hotels-header h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--gold);
+  margin: 0;
+  text-shadow: 0 0 10px rgba(212,175,55,0.3);
+}
+
+.back-btn {
+  position: absolute;
+  right: 40px;
+  top: 30px;
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.back-btn:hover {
+  background: var(--gold);
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px 8%;
+  border-bottom: 1px solid rgba(212,175,55,0.2);
+}
+
+.filters label {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.filters select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(212,175,55,0.3);
+  background: #1b1b1b;
+  color: var(--text);
+}
+
+#amenitiesFilters label {
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+/* HOTELS GRID */
+.hotels-section {
+  padding: 40px 8%;
+}
+
+.hotels-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+  gap: 30px;
+}
+
+/* HOTEL CARD */
+.hotel-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(212, 175, 55, 0.15);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+  transition: 0.3s ease;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+.hotel-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 6px 30px rgba(212, 175, 55, 0.3);
+  border-color: var(--gold);
+}
+
+.hotel-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* HOTEL INFO */
+.hotel-info {
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hotel-info h3 {
+  color: var(--gold);
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.hotel-info p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* RATING */
+.hotel-info .rating {
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+/* BOTTOM */
+.hotel-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--gold);
+}
+
+.hotel-bottom button {
+  border: none;
+  border-radius: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.book-btn {
+  background: var(--gold);
+  color: #000;
+}
+.book-btn:hover { background: #caa435; }
+
+.save-btn {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+.save-btn:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  background: #1b1b1b;
+  color: #eee;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  font-family: "Poppins", sans-serif;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--gold);
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+input[type="date"],
+input[type="number"],
+input[type="text"] {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--gold);
+  background: #0b0b0b;
+  color: #eee;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.confirm-btn, .save-btn {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  flex:1;
+  margin: 0 5px;
+  transition: 0.3s;
+}
+
+.confirm-btn {
+  background: var(--gold);
+  color: #000;
+}
+.confirm-btn:hover { background: #caa435; }
+
+.save-btn {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+.save-btn:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+.price-output {
+  font-weight: 600;
+  margin-top: 8px;
+  color: var(--gold);
+  text-align: center;
+}
+
+.form-inline {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.payment-methods {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+.cancel-btn {
+  background: transparent;
+  border: 1px solid #ff4d4d;
+  color: #ff4d4d;
+}
+.cancel-btn:hover {
+  background: #ff4d4d;
+  color: #000;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .filters { flex-direction: column; gap: 12px; }
+  .hotel-card img { height: 180px; }
+}
+
+/* =========================
+   ⭐ FEEDBACK STYLING
+========================= */
+
+/* Feedback button inside card */
+.feedback-btn {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.feedback-btn:hover {
+  background: var(--gold);
+  color: #000;
+  box-shadow: 0 0 12px rgba(212,175,55,0.5);
+}
+
+/* Review count */
+.feedback-list {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* =========================
+   FEEDBACK MODAL
+========================= */
+
+#feedbackModal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(4px);
+  z-index: 10000;
+  justify-content: center;
+  align-items: center;
+}
+
+#feedbackModal .modal-content {
+  background: linear-gradient(145deg, #1b1b1b, #0f0f0f);
+  border-radius: 18px;
+  padding: 25px;
+  width: 90%;
+  max-width: 420px;
+  border: 1px solid rgba(212,175,55,0.25);
+  box-shadow: 0 0 40px rgba(212,175,55,0.25);
+  animation: popIn 0.35s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+#feedbackModal h2 {
+  color: var(--gold);
+  margin-bottom: 12px;
+  text-align: center;
+  text-shadow: 0 0 10px rgba(212,175,55,0.3);
+}
+
+#feedbackModal label {
+  font-size: 0.85rem;
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+#feedbackModal input,
+#feedbackModal select,
+#feedbackModal textarea {
+  background: #0b0b0b;
+  border: 1px solid rgba(212,175,55,0.3);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+#feedbackModal textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+/* Submit button */
+#submitFeedback {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 25px;
+  background: var(--gold);
+  color: #000;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#submitFeedback:hover {
+  background: #caa435;
+  box-shadow: 0 0 15px rgba(212,175,55,0.6);
+}
+
+/* Close icon */
+#closeFeedback {
+  float: right;
+  cursor: pointer;
+  font-size: 22px;
+  color: var(--gold);
+}
+
+#closeFeedback:hover {
+  color: #fff;
+}
+
+/* ================= FEEDBACK MODAL ================= */
+
+.star-rating {
+  display: flex;
+  gap: 8px;
+  font-size: 24px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.star-rating i {
+  color: #555;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.star-rating i:hover {
+  transform: scale(1.15);
+}
+
+.star-rating i.active {
+  color: var(--gold);
+}
+
+.feedback-success {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 10px;
+  background: rgba(212,175,55,0.12);
+  color: var(--gold);
+  text-align: center;
+  animation: fadeUp 0.4s ease;
+}
+
+.feedback-success i {
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ================= FEEDBACK BUTTON ================= */
+
+.feedback-btn {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 6px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 13px;
+}
+
+.feedback-btn:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+/* ================= MODAL ENHANCEMENTS ================= */
+
+.modal-content {
+  animation: fadeUp 0.35s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

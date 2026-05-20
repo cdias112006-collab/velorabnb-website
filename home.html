@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Airbnb Clone — Home</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Main styles -->
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body class="theme-gold">
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header-left">
+      <img src="pictures\home.jpg" alt="logo" class="logo" />
+      <h1 class="brand">Velorabnb</h1>
+    </div>
+
+    <div class="header-center">
+      <div class="search-wrap">
+        <input id="searchInput" autocomplete="off" placeholder="Search destinations (e.g. Goa, Paris...)">
+        <i class="fa fa-search search-icon"></i>
+        <ul id="suggestions" class="suggestions hidden"></ul>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="profile-area">
+        <i id="profileIcon" class="fa fa-user-circle profile-icon"></i>
+        <div id="profileDropdown" class="dropdown hidden" aria-hidden="true">
+          <button id="dpEditProfile" class="dropdown-item"><i class="fa fa-edit"></i> Edit Profile</button>
+          <button id="dpSaved" class="dropdown-item"><i class="fa fa-bookmark"></i> Saved Destinations</button>
+          <button id="dpBookings" class="dropdown-item"><i class="fa fa-receipt"></i> Booking History</button>
+          <button id="dpFeedbacks" class="dropdown-item"><i class="fa fa-comment-dots"></i> My Feedbacks</button>
+          <div class="dropdown-divider"></div>
+          <label class="dropdown-item theme-toggle">
+            <input type="checkbox" id="themeToggle"> <i class="fa fa-palette"></i> Toggle Theme
+          </label>
+          <div class="dropdown-divider"></div>
+          <button id="dpLogout" class="dropdown-item logout"><i class="fa fa-sign-out-alt"></i> Logout</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main class="main">
+    <section class="welcome">
+      <h2 id="welcomeText">Welcome</h2>
+      <p class="sub">Search destinations, save your favourites or make a booking.</p>
+    </section>
+
+    <!-- Destination results grid -->
+    <section id="results" class="results-grid"></section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="contact">
+        <strong>Carol Dias</strong> | 📞 7483300412
+      </div>
+
+      <div class="footer-actions">
+        <button id="contactUsBtn" class="link-btn"><i class="fa fa-envelope"></i> Contact Us</button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/7483300412" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <div class="copyright">© 2025 Airbnb Clone</div>
+    </div>
+  </footer>
+
+  <!-- ========== MODALS ========== -->
+
+  <!-- Edit Profile Modal -->
+  <div class="modal hidden" id="modalEditProfile" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" data-close="modalEditProfile">&times;</button>
+      <h3>Edit Profile</h3>
+      <label>Full name</label>
+      <input id="edit_fullname" type="text" placeholder="Full name">
+      <label>Username</label>
+      <input id="edit_username" type="text" placeholder="Username">
+      <label>Password</label>
+      <input id="edit_password" type="password" placeholder="New password">
+      <div class="modal-actions">
+        <button id="saveProfileBtn" class="btn primary">Save</button>
+        <button class="btn" data-close="modalEditProfile">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Destinations Modal -->
+  <div class="modal hidden" id="modalSaved" role="dialog" aria-modal="true">
+    <div class="modal-box large">
+      <button class="modal-close" data-close="modalSaved">&times;</button>
+      <h3>Saved Destinations</h3>
+      <div id="savedContainer" class="cards"></div>
+      <div id="savedEmpty" class="empty">No saved destinations yet.</div>
+    </div>
+  </div>
+
+  <!-- Bookings Modal -->
+  <div class="modal hidden" id="modalBookings" role="dialog" aria-modal="true">
+    <div class="modal-box large">
+      <button class="modal-close" data-close="modalBookings">&times;</button>
+      <h3>Booking History</h3>
+      <div id="bookingsContainer" class="cards"></div>
+      <div id="bookingsEmpty" class="empty">No bookings yet.</div>
+    </div>
+  </div>
+
+  <!-- My Feedbacks Modal -->
+  <div class="modal hidden" id="modalFeedbacks" role="dialog" aria-modal="true">
+    <div class="modal-box large">
+      <button class="modal-close" data-close="modalFeedbacks">&times;</button>
+      <h3>My Feedbacks</h3>
+      <div id="feedbacksContainer" class="cards"></div>
+      <div id="feedbacksEmpty" class="empty">No feedback submitted yet.</div>
+    </div>
+  </div>
+
+  <!-- Contact Us Modal -->
+  <div class="modal hidden" id="modalContact" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" data-close="modalContact">&times;</button>
+      <h3>Contact Us</h3>
+      <p><strong>Carol Dias</strong></p>
+      <p>Phone: 📞 7483300412</p>
+      <p>Email: <a href="mailto:carol@example.com">carol11@gmail.com</a></p>
+      <div class="modal-actions">
+        <button class="btn" data-close="modalContact">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCRIPT ========== -->
+  <script src="home.js"></script>
+</body>
+</html>
